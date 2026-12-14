@@ -1,7 +1,7 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2026. 12. 13. 오후 6:26 KST",
-  "oneLineConclusion": "일요일 브리핑 — S&P500 7,066 (+0.29%), 나스닥 (+1.06%), 다우 (-0.29%). 삼성전자 175,900원 (-6.59%), 엔비디아 (+2.27%). 원/달러 1,324원. 강세: 기술·커뮤니케이션. 약세: 에너지·유틸리티.",
+  "generatedAt": "2026. 12. 14. 오후 12:37 KST",
+  "oneLineConclusion": "월요일 브리핑 — S&P500 7,066 (+0.29%), 나스닥 (+1.06%), 다우 (-0.29%). 삼성전자 177,400원 (+0.34%), 엔비디아 (+2.27%). 원/달러 1,321원. 강세: 기술·커뮤니케이션. 약세: 에너지·유틸리티.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
     "months": [
@@ -262,21 +262,21 @@
   "macroIndicators": [
     {
       "name": "원/달러",
-      "value": "1,324",
+      "value": "1,321",
       "direction": "down",
       "note": "전일比 -0.3%"
     },
     {
       "name": "금",
-      "value": "$3,744",
-      "direction": "up",
-      "note": "+1.9%"
+      "value": "$3,729",
+      "direction": "down",
+      "note": "-0.4%"
     },
     {
       "name": "은",
-      "value": "$44",
-      "direction": "up",
-      "note": "+2.2%"
+      "value": "$43",
+      "direction": "down",
+      "note": "-0.5%"
     },
     {
       "name": "VIX",
@@ -448,9 +448,9 @@
       "sector": "반도체",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 175900,
+      "closePrice": 177400,
       "afterHoursPrice": null,
-      "changePercent": -6.59,
+      "changePercent": 0.34,
       "targetLow": 213000,
       "targetAverage": 426278,
       "targetHigh": 690000,
@@ -463,9 +463,9 @@
       "sector": "반도체",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 1165000,
+      "closePrice": 1216000,
       "afterHoursPrice": null,
-      "changePercent": -8.34,
+      "changePercent": 3.75,
       "targetLow": 1350000,
       "targetAverage": 2734076,
       "targetHigh": 4300000,
@@ -687,9 +687,9 @@
       "sector": "커뮤니케이션",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 159000,
+      "closePrice": 159550,
       "afterHoursPrice": null,
-      "changePercent": -3.52,
+      "changePercent": 0.35,
       "targetLow": 130000,
       "targetAverage": 270103,
       "targetHigh": 390000,
@@ -836,9 +836,9 @@
       "sector": "산업/원전",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 47750,
+      "closePrice": 48450,
       "afterHoursPrice": null,
-      "changePercent": -4.12,
+      "changePercent": 1.36,
       "targetLow": 53000,
       "targetAverage": 106844,
       "targetHigh": 160000,
@@ -901,9 +901,9 @@
       "sector": "임의소비",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 271500,
+      "closePrice": 271000,
       "afterHoursPrice": null,
-      "changePercent": -2.51,
+      "changePercent": -0.18,
       "targetLow": 260000,
       "targetAverage": 484494,
       "targetHigh": 740000,
