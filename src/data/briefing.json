@@ -1,7 +1,7 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2026. 12. 19. 오전 10:01 KST",
-  "oneLineConclusion": "토요일 브리핑 — S&P500 7,307 (+1.52%), 나스닥 (+1.55%), 다우 (+1.63%). 삼성전자 178,100원 (-0.28%), 엔비디아 (+3.90%). 원/달러 1,342원. 강세: 기술·경기소비재. 약세: 여스케어·유틸리티.",
+  "generatedAt": "2026. 12. 20. 오전 1:51 KST",
+  "oneLineConclusion": "일요일 브리핑 — S&P500 7,301 (+1.43%), 나스닥 (+1.90%), 다우 (+1.21%). 삼성전자 178,100원 (-0.28%), 엔비디아 (+5.10%). 원/달러 1,347원. 강세: 기술·커뮤니케이션. 약세: 여스케어·유틸리티.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
     "months": [
@@ -262,21 +262,21 @@
   "macroIndicators": [
     {
       "name": "원/달러",
-      "value": "1,344",
+      "value": "1,347",
       "direction": "up",
-      "note": "전일比 +0.3%"
+      "note": "전일比 +0.5%"
     },
     {
       "name": "금",
-      "value": "$3,675",
+      "value": "$3,678",
       "direction": "down",
-      "note": "-0.4%"
+      "note": "-0.3%"
     },
     {
       "name": "은",
       "value": "$43",
-      "direction": "up",
-      "note": "+0.5%"
+      "direction": "down",
+      "note": "-0.3%"
     },
     {
       "name": "VIX",
@@ -482,7 +482,7 @@
       "afterHoursPrice": null,
       "changePercent": 5.1,
       "targetLow": 135.0,
-      "targetAverage": 232.07,
+      "targetAverage": 231.21,
       "targetHigh": 350.0,
       "keyNews": "7/6 +0.4%(195.55달러)로 선방했으나 화요일 프리마켓 -1.6%(192.5달러). 딥시크 자체 AI칩 개발 보도(로이터)와 카이버 서버 지연설(회사는 공식 부인)이 겹치는 헤드라인 리스크 구간. 애널 58명 Strong Buy(1.3)·평균목표가(301.6달러) 대비 안전마진 약 35%로 메가캡 중 매력 상위. 8/26 실적 전까지 분할 관점",
       "dataTime": "美 직전 종가 (자동)",
@@ -545,8 +545,8 @@
       "closePrice": 58.8,
       "afterHoursPrice": null,
       "changePercent": 3.18,
-      "targetLow": 60.0,
-      "targetAverage": 87.52,
+      "targetLow": 50.0,
+      "targetAverage": 86.81,
       "targetHigh": 160.0,
       "keyNews": "7/6 +1.5%(122.20달러)로 반등했으나 프리마켓 -3.6%(117.74달러)로 재차 밀림. 1년 +447% 폭등 뒤 현재가가 평균목표가(100.9달러)를 여전히 20% 이상 상회하고 월가 'Hold'(2.6) — 과열·고변동 구간, 반사적 저가매수 금물",
       "dataTime": "美 직전 종가 (자동)",
@@ -594,7 +594,7 @@
       "afterHoursPrice": null,
       "changePercent": 2.65,
       "targetLow": 85.0,
-      "targetAverage": 223.07,
+      "targetAverage": 220.45,
       "targetHigh": 375.0,
       "keyNews": "",
       "dataTime": "美 직전 종가 (자동)",
@@ -611,7 +611,7 @@
       "afterHoursPrice": null,
       "changePercent": 2.57,
       "targetLow": 440.0,
-      "targetAverage": 634.7,
+      "targetAverage": 634.14,
       "targetHigh": 870.0,
       "keyNews": "7/6 -1.0%(386.74달러)로 랠리 속 숨고르기, 프리마켓은 +1.3%(391.61달러) 반등. 현재가가 목표가 하단(400달러)도 하회 → 평균목표가(561달러) 대비 안전마진 약 31%로 메가캡 중 최상위권. 애널 55명 Strong Buy(1.3). 정규장 분할 관점 최우선 관찰, 7/29 실적이 분수령",
       "dataTime": "美 직전 종가 (자동)",
@@ -706,7 +706,7 @@
       "afterHoursPrice": null,
       "changePercent": 5.62,
       "targetLow": 80.0,
-      "targetAverage": 222.58,
+      "targetAverage": 224.06,
       "targetHigh": 274.0,
       "keyNews": "7/6 +2.5%(132.54달러)로 엔비디아 파트너십 모멘텀 지속, 프리마켓도 +1.3%. 평균목표가(183.1달러) 대비 안전마진 약 28%이나 PER 149배 초고밸류·변동성 극심. 월가 등급도 'Buy'(1.8)로 반도체 대형주보다 낮음 — 재료 소멸 시 되돌림이 큰 유형이므로 추격 금지, 비중·손절선 우선",
       "dataTime": "美 직전 종가 (자동)",
@@ -805,8 +805,8 @@
       "closePrice": 28.12,
       "afterHoursPrice": null,
       "changePercent": 10.93,
-      "targetLow": 30.0,
-      "targetAverage": 55.68,
+      "targetLow": 25.0,
+      "targetAverage": 53.32,
       "targetHigh": 108.0,
       "keyNews": "7/6 -5.3%(80.64달러)로 상승장 속 나홀로 하락, 프리마켓도 -2.7%(78.5달러). 공매도 잔고가 유통주식의 21%로 수급 취약. 현재가가 평균목표가(81.5달러)에 근접해 안전마진 약 1% — 위성-스마트폰 직접통신 스토리는 유효하나 추격 매수 강한 주의",
       "dataTime": "美 직전 종가 (자동)",
@@ -888,7 +888,7 @@
       "afterHoursPrice": null,
       "changePercent": 8.17,
       "targetLow": 4.0,
-      "targetAverage": 6.51,
+      "targetAverage": 6.46,
       "targetHigh": 11.0,
       "keyNews": "7/6 +4.8%(17.82달러) 반등했으나 현재가가 평균목표가(18.6달러)에 근접해 상단 여력 제한적. 공매도 비중이 유통주식의 38%에 달하는 초고변동주, 월가 'Hold'(2.8) — 관망 유지",
       "dataTime": "美 직전 종가 (자동)",
@@ -920,7 +920,7 @@
       "afterHoursPrice": null,
       "changePercent": 5.24,
       "targetLow": 128.11,
-      "targetAverage": 406.72,
+      "targetAverage": 406.91,
       "targetHigh": 600.0,
       "keyNews": "7/6 +6.7%(419.77달러) 급등, 프리마켓 -0.8% 되돌림. 7/22 2Q 실적을 앞두고 기대 선반영 중이나 현재가가 평균목표가(423.4달러)에 사실상 도달해 안전마진 약 1% — 실적 전 추격은 위험/보상이 나쁜 베팅. 월가 'Buy' 2.3등급, PER 382배 밸류 부담 유의",
       "dataTime": "美 직전 종가 (자동)",
@@ -936,8 +936,8 @@
       "closePrice": 14.18,
       "afterHoursPrice": null,
       "changePercent": 10.84,
-      "targetLow": 23.0,
-      "targetAverage": 49.72,
+      "targetLow": 20.0,
+      "targetAverage": 49.24,
       "targetHigh": 80.0,
       "keyNews": "7/6 +13.1%(43.91달러) 폭등 — AI 데이터센터 전환 기대 재점화. 프리마켓 -2.3% 되돌림. 평균목표가(80.93달러) 대비 안전마진 약 46%로 넓으나 공매도 잔고가 유통주식의 18%가 넘는 초고변동주 — 하루 ±10%가 일상이므로 소액·분할 외 접근 금지",
       "dataTime": "美 직전 종가 (자동)",
