@@ -1,7 +1,7 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2026. 12. 23. 오전 10:57 KST",
-  "oneLineConclusion": "수요일 브리핑 — S&P500 7,314 (-0.47%), 나스닥 (-1.14%), 다우 (-0.09%). 삼성전자 178,900원 (-3.66%), 엔비디아 (-4.66%). 원/달러 1,337원. 강세: 에너지·커뮤니케이션. 약세: 기술·산업재.",
+  "generatedAt": "2026. 12. 24. 오전 3:53 KST",
+  "oneLineConclusion": "목요일 브리핑 — S&P500 7,360 (+0.61%), 나스닥 (+0.82%), 다우 (+0.54%). 삼성전자 180,800원 (+1.23%), 엔비디아 (+2.26%). 원/달러 1,338원. 강세: 산업재·유틸리티. 약세: 경기소비재·에너지.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
     "months": [
@@ -163,130 +163,130 @@
     ]
   },
   "usMarketCap": {
-    "asOf": "美 직전 종가 기준 (자동·2026-12-22)",
+    "asOf": "美 직전 종가 기준 (자동·2026-12-23)",
     "items": [
       {
         "rank": 1,
         "ticker": "NVDA",
         "nameKo": "엔비디아",
-        "marketCap": "$3.24T",
-        "changePercent": -5.1
+        "marketCap": "$3.33T",
+        "changePercent": 2.2
       },
       {
         "rank": 2,
         "ticker": "GOOGL",
         "nameKo": "알파벳(구글)",
-        "marketCap": "$3.56T",
-        "changePercent": -0.7
+        "marketCap": "$3.55T",
+        "changePercent": -0.8
       },
       {
         "rank": 3,
         "ticker": "AAPL",
         "nameKo": "애플",
-        "marketCap": "$4.96T",
-        "changePercent": -0.3
+        "marketCap": "$4.98T",
+        "changePercent": 0.4
       },
       {
         "rank": 4,
         "ticker": "MSFT",
         "nameKo": "마이크로소프트",
         "marketCap": "$3.41T",
-        "changePercent": -0.5
+        "changePercent": 0.0
       },
       {
         "rank": 5,
         "ticker": "AMZN",
         "nameKo": "아마존",
-        "marketCap": "$2.95T",
-        "changePercent": 1.1
+        "marketCap": "$2.94T",
+        "changePercent": -0.4
       },
       {
         "rank": 6,
         "ticker": "TSM",
         "nameKo": "TSMC",
         "marketCap": "$1.80T",
-        "changePercent": -3.1
+        "changePercent": -0.3
       },
       {
         "rank": 7,
         "ticker": "AVGO",
         "nameKo": "브로드컴",
-        "marketCap": "$1.86T",
-        "changePercent": -2.2
+        "marketCap": "$1.89T",
+        "changePercent": 1.3
       },
       {
         "rank": 8,
         "ticker": "TSLA",
         "nameKo": "테슬라",
-        "marketCap": "$1.55T",
-        "changePercent": -0.3
+        "marketCap": "$1.56T",
+        "changePercent": 0.0
       },
       {
         "rank": 9,
         "ticker": "META",
         "nameKo": "메타",
         "marketCap": "$1.87T",
-        "changePercent": 0.9
+        "changePercent": 0.0
       },
       {
         "rank": 10,
         "ticker": "BRK-B",
         "nameKo": "버크셔해서웨이",
-        "marketCap": "$1.24T",
-        "changePercent": 1.0
+        "marketCap": "$1.25T",
+        "changePercent": 0.9
       }
     ]
   },
   "marketIndexes": [
     {
       "name": "다우존스",
-      "value": "49,781",
-      "changePercent": -0.04
+      "value": "50,037",
+      "changePercent": 0.54
     },
     {
       "name": "S&P 500",
-      "value": "7,318",
-      "changePercent": -0.41
+      "value": "7,360",
+      "changePercent": 0.61
     },
     {
       "name": "나스닥",
-      "value": "24,746",
-      "changePercent": -1.08
+      "value": "24,945",
+      "changePercent": 0.82
     },
     {
       "name": "러셀 2000",
-      "value": "2,677",
-      "changePercent": -0.72
+      "value": "2,682",
+      "changePercent": 0.2
     }
   ],
   "macroIndicators": [
     {
       "name": "원/달러",
-      "value": "1,337",
-      "direction": "flat",
-      "note": "전일比 +0.0%"
+      "value": "1,338",
+      "direction": "up",
+      "note": "전일比 +0.1%"
     },
     {
       "name": "금",
-      "value": "$3,613",
-      "direction": "flat",
-      "note": "-0.0%"
+      "value": "$3,621",
+      "direction": "up",
+      "note": "+0.6%"
     },
     {
       "name": "은",
       "value": "$42",
-      "direction": "down",
-      "note": "-0.3%"
+      "direction": "up",
+      "note": "+1.7%"
     },
     {
       "name": "VIX",
-      "value": "17.4",
-      "direction": "up",
-      "note": "+2.0%"
+      "value": "16.0",
+      "direction": "down",
+      "note": "-7.9%"
     },
     {
       "name": "美10년물",
-      "value": "5.01%",
+      "value": "5.03%",
       "direction": "flat"
     },
     {
@@ -299,37 +299,37 @@
   "sectorRotation": {
     "strong": [
       {
-        "sector": "에너지(XLE)",
-        "changePercent": 1.3
-      },
-      {
-        "sector": "커뮤니케이션(XLC)",
+        "sector": "산업재(XLI)",
         "changePercent": 1.0
       },
       {
         "sector": "유틸리티(XLU)",
-        "changePercent": 0.7
+        "changePercent": 0.9
+      },
+      {
+        "sector": "여스케어(XLV)",
+        "changePercent": 0.9
       },
       {
         "sector": "필수소비재(XLP)",
-        "changePercent": 0.7
+        "changePercent": 0.6
       }
     ],
     "weak": [
       {
-        "sector": "기술(XLK)",
-        "changePercent": -2.4
-      },
-      {
-        "sector": "산업재(XLI)",
-        "changePercent": -0.3
-      },
-      {
-        "sector": "여스케어(XLV)",
+        "sector": "경기소비재(XLY)",
         "changePercent": 0.2
       },
       {
-        "sector": "경기소비재(XLY)",
+        "sector": "에너지(XLE)",
+        "changePercent": 0.3
+      },
+      {
+        "sector": "커뮤니케이션(XLC)",
+        "changePercent": 0.3
+      },
+      {
+        "sector": "기술(XLK)",
         "changePercent": 0.3
       }
     ]
@@ -448,9 +448,9 @@
       "sector": "반도체",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 181200,
+      "closePrice": 180800,
       "afterHoursPrice": null,
-      "changePercent": 1.46,
+      "changePercent": 1.23,
       "targetLow": 213000,
       "targetAverage": 422389,
       "targetHigh": 690000,
@@ -463,9 +463,9 @@
       "sector": "반도체",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 1183000,
+      "closePrice": 1177000,
       "afterHoursPrice": null,
-      "changePercent": 0.51,
+      "changePercent": 0.0,
       "targetLow": 1350000,
       "targetAverage": 2719845,
       "targetHigh": 4300000,
@@ -478,9 +478,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 134.93,
+      "closePrice": 138.96,
       "afterHoursPrice": null,
-      "changePercent": -5.1,
+      "changePercent": 2.26,
       "targetLow": 135.0,
       "targetAverage": 231.21,
       "targetHigh": 350.0,
@@ -494,9 +494,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 388.94,
+      "closePrice": 395.62,
       "afterHoursPrice": null,
-      "changePercent": -2.23,
+      "changePercent": 1.37,
       "targetLow": 350.0,
       "targetAverage": 502.07,
       "targetHigh": 690.0,
@@ -510,9 +510,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 422.1,
+      "closePrice": 419.01,
       "afterHoursPrice": null,
-      "changePercent": -10.86,
+      "changePercent": -1.22,
       "targetLow": 475.0,
       "targetAverage": 595.07,
       "targetHigh": 700.0,
@@ -526,9 +526,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 347.09,
+      "closePrice": 346.89,
       "afterHoursPrice": null,
-      "changePercent": -3.1,
+      "changePercent": -0.32,
       "targetLow": 440.0,
       "targetAverage": 592.09,
       "targetHigh": 1000.0,
@@ -542,9 +542,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 56.87,
+      "closePrice": 56.7,
       "afterHoursPrice": null,
-      "changePercent": -3.43,
+      "changePercent": -0.39,
       "targetLow": 50.0,
       "targetAverage": 86.81,
       "targetHigh": 160.0,
@@ -558,9 +558,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 161.79,
+      "closePrice": 162.74,
       "afterHoursPrice": null,
-      "changePercent": -2.0,
+      "changePercent": 0.32,
       "targetLow": 100.0,
       "targetAverage": 188.86,
       "targetHigh": 305.0,
@@ -574,9 +574,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 161.53,
+      "closePrice": 160.97,
       "afterHoursPrice": null,
-      "changePercent": -7.05,
+      "changePercent": -0.65,
       "targetLow": 145.0,
       "targetAverage": 254.86,
       "targetHigh": 370.0,
@@ -590,9 +590,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 86.34,
+      "closePrice": 86.21,
       "afterHoursPrice": null,
-      "changePercent": -5.8,
+      "changePercent": -0.46,
       "targetLow": 85.0,
       "targetAverage": 220.45,
       "targetHigh": 375.0,
@@ -607,11 +607,11 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 458.91,
+      "closePrice": 458.67,
       "afterHoursPrice": null,
-      "changePercent": -0.5,
+      "changePercent": 0.03,
       "targetLow": 440.0,
-      "targetAverage": 634.14,
+      "targetAverage": 635.32,
       "targetHigh": 870.0,
       "keyNews": "7/6 -1.0%(386.74달러)로 랠리 속 숨고르기, 프리마켓은 +1.3%(391.61달러) 반등. 현재가가 목표가 하단(400달러)도 하회 → 평균목표가(561달러) 대비 안전마진 약 31%로 메가캡 중 최상위권. 애널 55명 Strong Buy(1.3). 정규장 분할 관점 최우선 관찰, 7/29 실적이 분수령",
       "dataTime": "美 직전 종가 (자동)",
@@ -623,9 +623,9 @@
       "sector": "커뮤니케이션",
       "market": "US",
       "currency": "USD",
-      "closePrice": 732.04,
+      "closePrice": 730.64,
       "afterHoursPrice": null,
-      "changePercent": 0.94,
+      "changePercent": -0.0,
       "targetLow": 685.0,
       "targetAverage": 840.88,
       "targetHigh": 1050.0,
@@ -639,9 +639,9 @@
       "sector": "임의소비",
       "market": "US",
       "currency": "USD",
-      "closePrice": 272.83,
+      "closePrice": 272.25,
       "afterHoursPrice": null,
-      "changePercent": 1.09,
+      "changePercent": -0.35,
       "targetLow": 230.0,
       "targetAverage": 327.2,
       "targetHigh": 405.0,
@@ -655,9 +655,9 @@
       "sector": "커뮤니케이션",
       "market": "US",
       "currency": "USD",
-      "closePrice": 289.92,
+      "closePrice": 288.85,
       "afterHoursPrice": null,
-      "changePercent": -0.7,
+      "changePercent": -0.83,
       "targetLow": 300.0,
       "targetAverage": 391.76,
       "targetHigh": 500.0,
@@ -671,9 +671,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 341.54,
+      "closePrice": 342.8,
       "afterHoursPrice": null,
-      "changePercent": -0.3,
+      "changePercent": 0.4,
       "targetLow": 250.0,
       "targetAverage": 350.33,
       "targetHigh": 425.0,
@@ -687,9 +687,9 @@
       "sector": "커뮤니케이션",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 156300,
+      "closePrice": 156800,
       "afterHoursPrice": null,
-      "changePercent": -0.06,
+      "changePercent": 0.26,
       "targetLow": 130000,
       "targetAverage": 270103,
       "targetHigh": 390000,
@@ -702,9 +702,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 205.75,
+      "closePrice": 207.56,
       "afterHoursPrice": null,
-      "changePercent": -0.57,
+      "changePercent": 0.86,
       "targetLow": 80.0,
       "targetAverage": 224.84,
       "targetHigh": 274.0,
@@ -719,9 +719,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 118.06,
+      "closePrice": 117.75,
       "afterHoursPrice": null,
-      "changePercent": -2.82,
+      "changePercent": -0.46,
       "targetLow": 100.0,
       "targetAverage": 204.25,
       "targetHigh": 400.0,
@@ -735,9 +735,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 280.76,
+      "closePrice": 280.49,
       "afterHoursPrice": null,
-      "changePercent": -0.77,
+      "changePercent": -0.41,
       "targetLow": 174.0,
       "targetAverage": 276.35,
       "targetHigh": 345.0,
@@ -751,9 +751,9 @@
       "sector": "양자컴퓨팅",
       "market": "US",
       "currency": "USD",
-      "closePrice": 11.39,
+      "closePrice": 10.69,
       "afterHoursPrice": null,
-      "changePercent": -11.02,
+      "changePercent": -6.43,
       "targetLow": 7.12,
       "targetAverage": 18.45,
       "targetHigh": 40.0,
@@ -768,9 +768,9 @@
       "sector": "양자컴퓨팅",
       "market": "US",
       "currency": "USD",
-      "closePrice": 32.7,
+      "closePrice": 30.92,
       "afterHoursPrice": null,
-      "changePercent": -10.07,
+      "changePercent": -5.72,
       "targetLow": 40.0,
       "targetAverage": 53.46,
       "targetHigh": 70.0,
@@ -785,9 +785,9 @@
       "sector": "우주",
       "market": "US",
       "currency": "USD",
-      "closePrice": 56.24,
+      "closePrice": 56.84,
       "afterHoursPrice": null,
-      "changePercent": -8.21,
+      "changePercent": 0.54,
       "targetLow": 40.0,
       "targetAverage": 89.77,
       "targetHigh": 127.0,
@@ -802,9 +802,9 @@
       "sector": "우주/통신",
       "market": "US",
       "currency": "USD",
-      "closePrice": 30.12,
+      "closePrice": 28.63,
       "afterHoursPrice": null,
-      "changePercent": -9.14,
+      "changePercent": -5.54,
       "targetLow": 25.0,
       "targetAverage": 53.32,
       "targetHigh": 108.0,
@@ -836,9 +836,9 @@
       "sector": "산업/원전",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 56200,
+      "closePrice": 55900,
       "afterHoursPrice": null,
-      "changePercent": 8.29,
+      "changePercent": 7.71,
       "targetLow": 53000,
       "targetAverage": 102299,
       "targetHigh": 160000,
@@ -851,9 +851,9 @@
       "sector": "유틸리티/원전",
       "market": "US",
       "currency": "USD",
-      "closePrice": 279.81,
+      "closePrice": 281.17,
       "afterHoursPrice": null,
-      "changePercent": -0.16,
+      "changePercent": 0.15,
       "targetLow": 238.0,
       "targetAverage": 334.45,
       "targetHigh": 400.0,
@@ -867,9 +867,9 @@
       "sector": "에너지",
       "market": "US",
       "currency": "USD",
-      "closePrice": 207.01,
+      "closePrice": 213.94,
       "afterHoursPrice": null,
-      "changePercent": -1.89,
+      "changePercent": 3.43,
       "targetLow": 102.0,
       "targetAverage": 278.73,
       "targetHigh": 380.0,
@@ -884,9 +884,9 @@
       "sector": "에너지",
       "market": "US",
       "currency": "USD",
-      "closePrice": 6.07,
+      "closePrice": 6.26,
       "afterHoursPrice": null,
-      "changePercent": -8.17,
+      "changePercent": 1.95,
       "targetLow": 4.0,
       "targetAverage": 6.46,
       "targetHigh": 11.0,
@@ -901,9 +901,9 @@
       "sector": "임의소비",
       "market": "KR",
       "currency": "KRW",
-      "closePrice": 313000,
+      "closePrice": 316500,
       "afterHoursPrice": null,
-      "changePercent": -0.79,
+      "changePercent": 0.32,
       "targetLow": 260000,
       "targetAverage": 476369,
       "targetHigh": 740000,
@@ -916,9 +916,9 @@
       "sector": "임의소비",
       "market": "US",
       "currency": "USD",
-      "closePrice": 392.16,
+      "closePrice": 393.51,
       "afterHoursPrice": null,
-      "changePercent": -0.28,
+      "changePercent": 0.03,
       "targetLow": 128.11,
       "targetAverage": 407.37,
       "targetHigh": 600.0,
@@ -933,9 +933,9 @@
       "sector": "에너지/AI",
       "market": "US",
       "currency": "USD",
-      "closePrice": 12.34,
+      "closePrice": 12.36,
       "afterHoursPrice": null,
-      "changePercent": -9.2,
+      "changePercent": -1.2,
       "targetLow": 20.0,
       "targetAverage": 48.15,
       "targetHigh": 80.0,
