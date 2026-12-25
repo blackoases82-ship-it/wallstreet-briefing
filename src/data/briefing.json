@@ -1,7 +1,7 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2026. 12. 25. 오전 11:10 KST",
-  "oneLineConclusion": "금요일 브리핑 — S&P500 7,431 (+0.72%), 나스닥 (+0.63%), 다우 (+0.88%). 삼성전자 183,700원 (+1.72%), 엔비디아 (+0.67%). 원/달러 1,333원. 강세: 커뮤니케이션·금융. 약세: 기술·산업재.",
+  "generatedAt": "2026. 12. 26. 오전 3:35 KST",
+  "oneLineConclusion": "토요일 브리핑 — S&P500 7,431 (+0.72%), 나스닥 (+0.63%), 다우 (+0.88%). 삼성전자 183,700원 (+1.72%), 엔비디아 (+0.67%). 원/달러 1,339원. 강세: 커뮤니케이션·금융. 약세: 기술·산업재.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
     "months": [
@@ -163,7 +163,7 @@
     ]
   },
   "usMarketCap": {
-    "asOf": "美 직전 종가 기준 (자동·2026-12-24)",
+    "asOf": "美 직전 종가 기준 (자동·2026-12-25)",
     "items": [
       {
         "rank": 1,
@@ -262,9 +262,9 @@
   "macroIndicators": [
     {
       "name": "원/달러",
-      "value": "1,333",
-      "direction": "flat",
-      "note": "전일比 +0.0%"
+      "value": "1,339",
+      "direction": "up",
+      "note": "전일比 +0.5%"
     },
     {
       "name": "금",
@@ -274,9 +274,9 @@
     },
     {
       "name": "은",
-      "value": "$43",
-      "direction": "up",
-      "note": "+0.7%"
+      "value": "$42",
+      "direction": "down",
+      "note": "-0.1%"
     },
     {
       "name": "VIX",
@@ -496,7 +496,7 @@
       "currency": "USD",
       "closePrice": 398.38,
       "afterHoursPrice": null,
-      "changePercent": -0.41,
+      "changePercent": -0.4,
       "targetLow": 350.0,
       "targetAverage": 502.07,
       "targetHigh": 690.0,
