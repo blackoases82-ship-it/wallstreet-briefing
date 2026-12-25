@@ -1,6 +1,6 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2026. 12. 25. 오전 3:34 KST",
+  "generatedAt": "2026. 12. 25. 오전 11:10 KST",
   "oneLineConclusion": "금요일 브리핑 — S&P500 7,431 (+0.72%), 나스닥 (+0.63%), 다우 (+0.88%). 삼성전자 183,700원 (+1.72%), 엔비디아 (+0.67%). 원/달러 1,333원. 강세: 커뮤니케이션·금융. 약세: 기술·산업재.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
@@ -205,7 +205,7 @@
         "ticker": "TSM",
         "nameKo": "TSMC",
         "marketCap": "$1.81T",
-        "changePercent": -0.7
+        "changePercent": -0.9
       },
       {
         "rank": 7,
@@ -263,14 +263,14 @@
     {
       "name": "원/달러",
       "value": "1,333",
-      "direction": "down",
-      "note": "전일比 -0.3%"
+      "direction": "flat",
+      "note": "전일比 +0.0%"
     },
     {
       "name": "금",
-      "value": "$3,651",
+      "value": "$3,647",
       "direction": "down",
-      "note": "-0.2%"
+      "note": "-0.3%"
     },
     {
       "name": "은",
@@ -300,7 +300,7 @@
     "strong": [
       {
         "sector": "커뮤니케이션(XLC)",
-        "changePercent": 1.1
+        "changePercent": 1.2
       },
       {
         "sector": "금융(XLF)",
@@ -318,7 +318,7 @@
     "weak": [
       {
         "sector": "기술(XLK)",
-        "changePercent": 0.1
+        "changePercent": 0.2
       },
       {
         "sector": "산업재(XLI)",
@@ -496,7 +496,7 @@
       "currency": "USD",
       "closePrice": 398.38,
       "afterHoursPrice": null,
-      "changePercent": -0.4,
+      "changePercent": -0.41,
       "targetLow": 350.0,
       "targetAverage": 502.07,
       "targetHigh": 690.0,
@@ -526,9 +526,9 @@
       "sector": "반도체",
       "market": "US",
       "currency": "USD",
-      "closePrice": 348.84,
+      "closePrice": 348.11,
       "afterHoursPrice": null,
-      "changePercent": -0.73,
+      "changePercent": -0.94,
       "targetLow": 440.0,
       "targetAverage": 592.09,
       "targetHigh": 1000.0,
@@ -719,9 +719,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 119.9,
+      "closePrice": 120.04,
       "afterHoursPrice": null,
-      "changePercent": 1.05,
+      "changePercent": 1.16,
       "targetLow": 100.0,
       "targetAverage": 204.25,
       "targetHigh": 400.0,
@@ -735,9 +735,9 @@
       "sector": "기술",
       "market": "US",
       "currency": "USD",
-      "closePrice": 284.48,
+      "closePrice": 284.53,
       "afterHoursPrice": null,
-      "changePercent": 1.53,
+      "changePercent": 1.55,
       "targetLow": 174.0,
       "targetAverage": 276.35,
       "targetHigh": 345.0,
@@ -768,9 +768,9 @@
       "sector": "양자컴퓨팅",
       "market": "US",
       "currency": "USD",
-      "closePrice": 31.09,
+      "closePrice": 31.02,
       "afterHoursPrice": null,
-      "changePercent": -1.01,
+      "changePercent": -1.24,
       "targetLow": 40.0,
       "targetAverage": 53.46,
       "targetHigh": 70.0,
@@ -867,9 +867,9 @@
       "sector": "에너지",
       "market": "US",
       "currency": "USD",
-      "closePrice": 213.98,
+      "closePrice": 212.42,
       "afterHoursPrice": null,
-      "changePercent": -1.16,
+      "changePercent": -1.88,
       "targetLow": 102.0,
       "targetAverage": 274.68,
       "targetHigh": 354.0,
