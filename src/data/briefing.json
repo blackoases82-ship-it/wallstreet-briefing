@@ -1,7 +1,7 @@
 {
   "title": "나만의 월스트리트",
-  "generatedAt": "2027. 1. 1. 오전 11:27 KST",
-  "oneLineConclusion": "금요일 브리핑 — S&P500 7,241 (-1.23%), 나스닥 (-1.38%), 다우 (-1.13%). 삼성전자 176,100원 (-2.38%), 엔비디아 (-1.38%). 원/달러 1,330원. 강세: 에너지·필수소비재. 약세: 산업재·기술.",
+  "generatedAt": "2027. 1. 2. 오전 4:41 KST",
+  "oneLineConclusion": "토요일 브리핑 — S&P500 7,266 (-0.90%), 나스닥 (-0.95%), 다우 (-0.88%). 삼성전자 176,100원 (-2.38%), 엔비디아 (-0.83%). 원/달러 1,327원. 강세: 에너지·필수소비재. 약세: 산업재·기술.",
   "economicCalendar": {
     "note": "※ 일정·날짜는 예정(추정) 기준이며 변동될 수 있습니다. 자동 갱신됩니다.",
     "months": [
@@ -163,7 +163,7 @@
     ]
   },
   "usMarketCap": {
-    "asOf": "美 직전 종가 기준 (자동·2026-12-31)",
+    "asOf": "美 직전 종가 기준 (자동·2027-01-01)",
     "items": [
       {
         "rank": 1,
@@ -262,19 +262,19 @@
   "macroIndicators": [
     {
       "name": "원/달러",
-      "value": "1,330",
+      "value": "1,327",
       "direction": "down",
       "note": "전일比 -0.3%"
     },
     {
       "name": "금",
-      "value": "$3,589",
+      "value": "$3,597",
       "direction": "unknown",
       "note": ""
     },
     {
       "name": "은",
-      "value": "$43",
+      "value": "$42",
       "direction": "unknown",
       "note": ""
     },
@@ -530,7 +530,7 @@
       "afterHoursPrice": null,
       "changePercent": -0.61,
       "targetLow": 440.0,
-      "targetAverage": 592.09,
+      "targetAverage": 596.94,
       "targetHigh": 1000.0,
       "keyNews": "7/6 +4.1%(451.79달러)로 메타발 쇼크 낙폭 대부분 회복, 프리마켓 -1.8% 되돌림. 7/16 2Q 실적 발표 예정 — AI 파운드리 독점 지위 재확인 여부가 관건. 평균목표가(490.3달러) 대비 안전마진 약 8%로 좁아 실적 확인 후 대응이 합리적",
       "dataTime": "美 직전 종가 (자동)",
@@ -546,7 +546,7 @@
       "afterHoursPrice": null,
       "changePercent": -1.44,
       "targetLow": 50.0,
-      "targetAverage": 86.81,
+      "targetAverage": 87.22,
       "targetHigh": 160.0,
       "keyNews": "7/6 +1.5%(122.20달러)로 반등했으나 프리마켓 -3.6%(117.74달러)로 재차 밀림. 1년 +447% 폭등 뒤 현재가가 평균목표가(100.9달러)를 여전히 20% 이상 상회하고 월가 'Hold'(2.6) — 과열·고변동 구간, 반사적 저가매수 금물",
       "dataTime": "美 직전 종가 (자동)",
@@ -560,7 +560,7 @@
       "currency": "USD",
       "closePrice": 158.28,
       "afterHoursPrice": null,
-      "changePercent": -1.07,
+      "changePercent": -1.08,
       "targetLow": 100.0,
       "targetAverage": 188.86,
       "targetHigh": 305.0,
@@ -594,7 +594,7 @@
       "afterHoursPrice": null,
       "changePercent": -1.91,
       "targetLow": 85.0,
-      "targetAverage": 220.45,
+      "targetAverage": 215.83,
       "targetHigh": 375.0,
       "keyNews": "",
       "dataTime": "美 직전 종가 (자동)",
@@ -936,8 +936,8 @@
       "closePrice": 12.63,
       "afterHoursPrice": null,
       "changePercent": -3.44,
-      "targetLow": 20.0,
-      "targetAverage": 47.67,
+      "targetLow": 18.0,
+      "targetAverage": 46.32,
       "targetHigh": 80.0,
       "keyNews": "7/6 +13.1%(43.91달러) 폭등 — AI 데이터센터 전환 기대 재점화. 프리마켓 -2.3% 되돌림. 평균목표가(80.93달러) 대비 안전마진 약 46%로 넓으나 공매도 잔고가 유통주식의 18%가 넘는 초고변동주 — 하루 ±10%가 일상이므로 소액·분할 외 접근 금지",
       "dataTime": "美 직전 종가 (자동)",
